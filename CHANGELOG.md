@@ -1,5 +1,11 @@
 # @rimecms/embed-field
 
+## 1.1.1
+
+### Patch Changes
+
+- [`e4058ec`](https://github.com/bienbiendev/rime-embed-field/commit/e4058ec8a1caf407546a4ac568f3ac127335ef81) Thanks [@bienbiendev](https://github.com/bienbiendev)! - update to rime latest and svelteKit3
+
 ## 1.1.0
 
 ### Minor Changes
