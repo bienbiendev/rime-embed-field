@@ -2,6 +2,8 @@
 
 A RimeCMS embed field with preview. Currently support Youtube Vimeo and Spotify providers.
 
+Requires `rimecms` 1.8 or later (SvelteKit 3).
+
 Usage :
 
 ```ts

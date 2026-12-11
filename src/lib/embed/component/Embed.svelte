@@ -57,7 +57,7 @@
 		aspect-ratio: 16 / 9;
 		width: 100%;
 		max-width: 600px;
-		border: 1px solid var(--rz-input-border-color);
+		border: 1px solid var(--rz-border);
 		border-radius: var(--rz-size-4);
 	}
 	.rz-embed-field__iframe--spotify {

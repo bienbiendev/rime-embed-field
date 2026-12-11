@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { LiveEdit, LiveProvider } from 'rimecms';
+	import { LiveEdit, LiveProvider } from 'rimecms/public';
 
 	const { data } = $props();
 </script>

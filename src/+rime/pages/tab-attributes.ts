@@ -1,4 +1,4 @@
-import { embed } from '$lib/embed/index.js';
+import { embed } from '#lib/embed/index.js';
 import { slug, tab, text, toggle } from 'rimecms/fields';
 
 export const tabAttributes = tab('attributes')

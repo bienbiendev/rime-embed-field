@@ -24,15 +24,17 @@ pnpm-debug.log*
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
-# rime dev/codegen artifacts
-/db
+# rime
+.cache
 /logs
+/storage
 +rime.generated
-*.generated.d.ts
+src/routes/(rime)
+src/app.generated.d.ts
+src/rime.generated.d.ts
+src/rime.modules.generated.d.ts
 *.tgz
 
 # package-specific
 static
-src/routes/(rime)
 pnpm-*.yaml
-src/params
